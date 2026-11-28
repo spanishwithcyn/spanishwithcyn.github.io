@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spanish with Cyn – Španělština a latinskoamerická kultura v Praze i online</title>
+<title>Spanish with Cyn – Španělština a latinskoamerická kultura, osobně i online</title>
 <meta name="description" content="Lekce španělštiny s rodilou mluvčí z Latinské Ameriky. Salsa, bachata, tango a latinskoamerická kultura – Praha i online. První lekce 30 minut zdarma.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;500;700&display=swap">
 <style>
   :root{
---green:#1D1A4A; --green-2:#2B2766; --cream:#FFF8E6; --sand:#FFEDB0; --line:#F3D98A;
+--green:#1D1A4A; --green-2:#2B2766; --cream:#FFF8E6; --sand:#FFD23F; --line:#F3D98A;
 --terra:#F0532F; --terra-dark:#C8401F; --gold:#FFD23F; --ink:#1D1A4A; --soft:#3B3766;
---wa:#25D366; --wa-dark:#1DA851;
+--wa:#F0532F; --wa-dark:#C8401F;
 --display:"Archivo Black", Poppins, system-ui, sans-serif; --body:Poppins, system-ui, sans-serif;
 }
   *{box-sizing:border-box}
@@ -193,6 +193,28 @@
   .social{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem}
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 #bookForm{display:none}
+
+/* Latinoamerica magica */
+body{background:var(--gold)}
+.latam{padding:3.5rem 1.2rem 2.5rem;background:var(--ink);color:#fff;text-align:center}
+.lt-head h2{font-family:var(--display);color:var(--gold);font-size:clamp(1.7rem,4vw,2.6rem);margin:0 0 .3rem}
+.lt-head p{margin:0 0 1.6rem;opacity:.9}
+.lt-car{position:relative;max-width:1100px;margin:0 auto;aspect-ratio:1400/620;border-radius:24px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35);border:6px solid var(--terra)}
+.lt-slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1s ease}
+.lt-slide.on{opacity:1}
+.lt-slide img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.04);transition:transform 6s ease}
+.lt-slide.on img{transform:scale(1)}
+.lt-slide figcaption{position:absolute;left:1rem;bottom:1rem;background:rgba(29,26,74,.82);color:#fff;padding:.45rem .9rem;border-radius:999px;font-size:.95rem}
+.lt-slide figcaption b{color:var(--gold)}
+.lt-prev,.lt-next{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:var(--gold);color:var(--ink);font-size:1.8rem;line-height:1;cursor:pointer}
+.lt-prev{left:12px}.lt-next{right:12px}
+.lt-dots{position:absolute;right:1rem;bottom:1.1rem;display:flex;gap:6px}
+.lt-dots button{width:10px;height:10px;border-radius:50%;border:0;background:rgba(255,255,255,.55);cursor:pointer;padding:0}
+.lt-dots button.on{background:var(--gold)}
+.strip-places{background:var(--terra);color:#fff}
+.strip-places .track{animation-direction:reverse;animation-duration:40s}
+.strip-places span{color:#fff!important}
+.strip-places .dot{color:var(--gold)!important;margin:0 .2rem}
 </style>
 </head>
 <body>
@@ -219,7 +241,7 @@
   <span class="deco d1" aria-hidden="true">¡</span><span class="deco d2" aria-hidden="true">!</span>
   <div class="wrap">
     <div>
-      <p class="eyebrow" data-t="heroEyebrow">Španělština a latinskoamerická kultura · Praha i online</p>
+      <p class="eyebrow" data-t="heroEyebrow">Latinskoamerická kultura · Osobně i online</p>
       <h1 data-t="heroTitle" style="letter-spacing:-.01em">Španělština s hudbou, barvou a chutí.</h1>
       <p class="lead" data-t="heroLead">Učte se s rodilou mluvčí z Latinské Ameriky. Mluvit budete od první lekce – a objevíte salsu, bachatu, tango i chutě latinskoamerické kultury. 💃</p>
       <div class="actions">
@@ -237,6 +259,15 @@
 </header>
 <div class="strip" aria-hidden="true"><div class="track"><span>¡Hola!</span><span>¿Qué tal?</span><span>Me encanta</span><span>¡Vamos!</span><span>Mucho gusto</span><span>¡Salud!</span><span>Buen viaje</span><span>Gracias</span><span>¡Olé!</span><span>Hasta pronto</span><span>¡Hola!</span><span>¿Qué tal?</span><span>Me encanta</span><span>¡Vamos!</span><span>Mucho gusto</span><span>¡Salud!</span><span>Buen viaje</span><span>Gracias</span><span>¡Olé!</span><span>Hasta pronto</span></div></div>
 
+<!-- Latinoamerica magica: carrusel + lugares -->
+<section class="latam" aria-label="Latinoamérica">
+  <div class="lt-head"><h2 data-cs="Kam dnes poletí naše lekce? ✈️" data-en="Where will our class fly today? ✈️">Kam dnes poletí naše lekce? ✈️</h2>
+  <p data-cs="Nejkouzelnější místa Latinské Ameriky" data-en="The most magical places in Latin America">Nejkouzelnější místa Latinské Ameriky</p></div>
+  <div class="lt-car"><figure class="lt-slide on"><img src="https://images.unsplash.com/photo-1725197896738-76024a19016a?w=1400&h=620&fit=crop&q=75" alt="Machu Picchu – Perú" loading="eager"><figcaption><b>Machu Picchu</b> – Perú</figcaption></figure><figure class="lt-slide"><img src="https://images.unsplash.com/photo-1628190327904-3465108528a9?w=1400&h=620&fit=crop&q=75" alt="Lago Titicaca · Islas de los Uros – Perú" loading="lazy"><figcaption><b>Lago Titicaca · Islas de los Uros</b> – Perú</figcaption></figure><figure class="lt-slide"><img src="https://images.unsplash.com/photo-1526029655228-b7ee496c7819?w=1400&h=620&fit=crop&q=75" alt="Salar de Uyuni – Bolivia" loading="lazy"><figcaption><b>Salar de Uyuni</b> – Bolivia</figcaption></figure><figure class="lt-slide"><img src="https://images.unsplash.com/photo-1534943441045-1009d7cb0bb9?w=1400&h=620&fit=crop&q=75" alt="Cartagena de Indias – Colombia" loading="lazy"><figcaption><b>Cartagena de Indias</b> – Colombia</figcaption></figure><figure class="lt-slide"><img src="https://images.unsplash.com/photo-1568402102990-bc541580b59f?w=1400&h=620&fit=crop&q=75" alt="Chichén Itzá – México" loading="lazy"><figcaption><b>Chichén Itzá</b> – México</figcaption></figure><figure class="lt-slide"><img src="https://images.unsplash.com/photo-1598496437753-333a2880a98f?w=1400&h=620&fit=crop&q=75" alt="Cataratas del Iguazú – Argentina · Brasil" loading="lazy"><figcaption><b>Cataratas del Iguazú</b> – Argentina · Brasil</figcaption></figure><figure class="lt-slide"><img src="https://images.unsplash.com/photo-1558517286-6b7b81953cb5?w=1400&h=620&fit=crop&q=75" alt="Torres del Paine – Chile" loading="lazy"><figcaption><b>Torres del Paine</b> – Chile</figcaption></figure><figure class="lt-slide"><img src="https://images.unsplash.com/photo-1769565979248-3fd0135049c1?w=1400&h=620&fit=crop&q=75" alt="Tikal – Guatemala" loading="lazy"><figcaption><b>Tikal</b> – Guatemala</figcaption></figure>
+    <button class="lt-prev" aria-label="Anterior">‹</button><button class="lt-next" aria-label="Siguiente">›</button>
+    <div class="lt-dots"></div></div>
+</section>
+<div class="strip strip-places" aria-hidden="true"><div class="track"><span>Machu Picchu</span><span class="dot">✦</span><span>Salar de Uyuni</span><span class="dot">✦</span><span>Cartagena</span><span class="dot">✦</span><span>Chichén Itzá</span><span class="dot">✦</span><span>Cataratas del Iguazú</span><span class="dot">✦</span><span>Torres del Paine</span><span class="dot">✦</span><span>Tikal</span><span class="dot">✦</span><span>Lago Titicaca</span><span class="dot">✦</span><span>Galápagos</span><span class="dot">✦</span><span>La Habana</span><span class="dot">✦</span><span>Salto Ángel</span><span class="dot">✦</span><span>Río de Janeiro</span><span class="dot">✦</span><span>Atacama</span><span class="dot">✦</span><span>Tulum</span><span class="dot">✦</span><span>Valle de Cocora</span><span class="dot">✦</span><span>Montevideo</span><span class="dot">✦</span><span>Machu Picchu</span><span class="dot">✦</span><span>Salar de Uyuni</span><span class="dot">✦</span><span>Cartagena</span><span class="dot">✦</span><span>Chichén Itzá</span><span class="dot">✦</span><span>Cataratas del Iguazú</span><span class="dot">✦</span><span>Torres del Paine</span><span class="dot">✦</span><span>Tikal</span><span class="dot">✦</span><span>Lago Titicaca</span><span class="dot">✦</span><span>Galápagos</span><span class="dot">✦</span><span>La Habana</span><span class="dot">✦</span><span>Salto Ángel</span><span class="dot">✦</span><span>Río de Janeiro</span><span class="dot">✦</span><span>Atacama</span><span class="dot">✦</span><span>Tulum</span><span class="dot">✦</span><span>Valle de Cocora</span><span class="dot">✦</span><span>Montevideo</span></div></div>
 <section class="who">
   <div class="wrap reveal">
     <p class="eyebrow" data-t="whoEyebrow">Pro koho</p>
@@ -452,7 +483,7 @@ const T = {
     prEyebrow:"Free · no sign-up", prTitle:"Practise your Spanish right now", prSub:"Play the quiz, flip the cards and listen to the pronunciation. Just a few minutes a day makes a difference!",
     tabQuiz:"🎯 Quiz: false friends", tabCards:"🃏 Word cards", tabPhrase:"💬 Phrase of the day", cardsHelp:"Click a card to see the translation. 🔊 = listen to the pronunciation.",
     listen:"🔊 Listen", another:"Another phrase", igEyebrow:"From Instagram", igTitle:"Small tips, big progress", igFollow:"📸 Follow on Instagram", fbFollow:"👍 Facebook", navPractice:"Practise free",
-    navCta:"Free lesson", heroEyebrow:"Spanish & Latin American culture · Prague & online", heroTitle:"Spanish with music, colour and flavour.",
+    navCta:"Free lesson", heroEyebrow:"Latin American culture · In person & online", heroTitle:"Spanish with music, colour and flavour.",
     heroLead:"Learn with a native speaker from Latin America. You'll speak from the very first lesson – and discover salsa, bachata, tango and the flavours of Latin American culture. 💃",
     heroCta:"I want my free lesson", heroCta2:"Pick a time", b1:"First 30 min free", b2:"Online & in person", b3:"MBA, 4 years teaching",
     whoEyebrow:"Who it's for", whoTitle:"Why do you want to learn Spanish?", ask:"Message me",
@@ -630,6 +661,16 @@ function cur(){var b=document.querySelector('[data-lang][aria-pressed="true"]');
 function apply(){var u=cur()==='en'?EN:CS;try{FORM=u;}catch(e){}document.querySelectorAll('a[href*="docs.google.com/forms"]').forEach(function(a){a.href=u;});}
 document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('[data-lang]'))setTimeout(apply,60);});
 apply();})();
+</script>
+<script>
+(function(){var s=[].slice.call(document.querySelectorAll('.lt-slide')),d=document.querySelector('.lt-dots'),i=0,tm;if(!s.length)return;
+s.forEach(function(_,k){var b=document.createElement('button');b.setAttribute('aria-label','Foto '+(k+1));b.onclick=function(){go(k);reset();};d.appendChild(b);});
+function go(n){s[i].classList.remove('on');d.children[i].classList.remove('on');i=(n+s.length)%s.length;s[i].classList.add('on');d.children[i].classList.add('on');}
+function reset(){clearInterval(tm);tm=setInterval(function(){go(i+1);},4500);}
+document.querySelector('.lt-prev').onclick=function(){go(i-1);reset();};document.querySelector('.lt-next').onclick=function(){go(i+1);reset();};
+go(0);reset();
+function tr(){var b=document.querySelector('[data-lang][aria-pressed="true"]'),en=b&&b.getAttribute('data-lang')==='en';document.querySelectorAll('[data-cs]').forEach(function(e){e.textContent=en?e.getAttribute('data-en'):e.getAttribute('data-cs');});}
+document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('[data-lang]'))setTimeout(tr,60);});tr();})();
 </script>
 </body>
 </html>
